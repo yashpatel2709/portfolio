@@ -78,6 +78,7 @@ h1 span{display:block;width:max-content}
 .head .lead{margin-top:1.5rem}
 .state{margin-top:1rem;max-width:42em;font-weight:700}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem clamp(2rem,6vw,5.5rem)}
+.who{grid-template-columns:15rem minmax(0,1fr) minmax(0,1fr);column-gap:clamp(2rem,4vw,3.4rem)}
 .two p+p,.head p+.made{margin-top:1rem}
 .made{color:var(--soft)}
 .links{margin-top:1.4rem!important;font-weight:700;display:flex;gap:1.6rem;flex-wrap:wrap}
@@ -148,6 +149,7 @@ table{border-collapse:collapse;width:100%}
 .land :focus-visible{outline-color:var(--high)}
 footer{background:var(--ink);color:#CBD3EC;text-align:center;font-size:.9rem;padding:0 1.2rem 2rem}
 
+@media(max-width:1180px){.who{grid-template-columns:15rem minmax(0,1fr)}.who .cv{grid-column:1/-1}}
 @media(max-width:900px){
   :root{--gut:1.3rem}
   .leg{padding:6rem var(--gut) 6rem 3.1rem}
@@ -156,7 +158,9 @@ footer{background:var(--ink);color:#CBD3EC;text-align:center;font-size:.9rem;pad
   .js .hero{padding-bottom:9.5rem}
   .js .space{position:relative;inset:auto;height:560px}
   .readout{left:3.1rem;right:1.2rem;width:auto;text-align:left}
-  .two,.split,.books,.shots,.facts.row{grid-template-columns:minmax(0,1fr)}
+  .who .cv{grid-column:auto}
+  .who .shot{width:min(15rem,100%)}
+  .two,.who,.split,.books,.shots,.facts.row{grid-template-columns:minmax(0,1fr)}
   .facts.row{gap:1.5rem}
   .js .field{width:12rem}.js .field.flip{margin-left:calc(17px - 12rem)}
   .demo figcaption{grid-template-columns:1fr}
